@@ -4,11 +4,14 @@ I build embedded firmware and the tools I use to debug it on real boards.
 
 [Portfolio](https://mohammedrayan.framer.website/) · [LinkedIn](https://www.linkedin.com/in/mohammed-rayan-117b411b2/) · [Open-source contributions](OPEN_SOURCE.md)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohammedryn/mohammedryn/profile-snake/contribution-snake-dark.svg">
+  <img alt="A purple pixel snake moving across Rayan’s GitHub contribution graph" src="https://raw.githubusercontent.com/mohammedryn/mohammedryn/profile-snake/contribution-snake.svg">
+</picture>
+
 ## What I’m working on
 
-**[RTOSTwin](https://github.com/mohammedryn/RTOSTwin)** records task and application events from Cortex-M firmware and turns them into offline reports and Perfetto timelines. The benchmark below shows how changing the recorder buffer, service budget, and UART rate affected a FreeRTOS capture on an STM32F401RE.
-
-[![Animated comparison of three FreeRTOS capture runs on STM32F401RE. The final run decoded 48,460 events in 12 seconds with no reported gaps or device loss.](rtostwin-benchmark.svg)](https://github.com/mohammedryn/RTOSTwin/blob/main/docs/reports/guided-integration-2026-11-14.md)
+**[RTOSTwin](https://github.com/mohammedryn/RTOSTwin)** records task and application events from Cortex-M firmware and turns them into offline reports and Perfetto timelines.
 
 [Try a capture without a board](https://github.com/mohammedryn/RTOSTwin#try-a-capture-without-a-board) · [Read the hardware benchmark](https://github.com/mohammedryn/RTOSTwin/blob/main/docs/reports/guided-integration-2026-11-14.md)
 
