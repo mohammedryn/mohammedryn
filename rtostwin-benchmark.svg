@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 344" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="344" viewBox="0 0 820 344" role="img" aria-labelledby="title description">
   <title id="title">RTOSTwin hardware benchmark</title>
   <desc id="description">Three documented capture runs. At 921600 baud, 24168 events with record gaps and device loss. At 2 Mbaud with budget 4, 48320 events with record gaps and device loss. At 2 Mbaud with budget 16, 48460 events in 12 seconds with no reported gaps or device loss. Highlight animation cycles between the runs.</desc>
   <style>
