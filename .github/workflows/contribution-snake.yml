@@ -26,7 +26,7 @@ jobs:
           outputs: |
             dist/contribution-snake.svg?palette=github-light
             dist/contribution-snake-dark.svg?palette=github-dark
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: contribution-snake
           path: dist/*.svg
@@ -39,8 +39,8 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v7
         with:
           name: contribution-snake
           path: ${{ runner.temp }}/contribution-snake
