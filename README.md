@@ -22,8 +22,7 @@ Embedded firmware, Linux kernel, and bare-metal systems — plus the debug tools
 
 - **Raspberry Pi Linux** — added `ism330dhcx` Device Tree support to `i2c-sensor` overlay, hardware-verified on Pi 5. [Merged PR #7808](https://github.com/raspberrypi/linux/pull/7808)
 - **Linux IIO (`rm3100`)** — corrected advertised sampling rate (`0.015 Hz` → `0.15 Hz`) across all 14 register mappings; applied to the IIO testing tree. [Patch thread](https://lore-kernel.gnuweeb.org/linux-iio/20261128184501.3d9a8442@jic23-hlaptop/T/)
-- **Tenstorrent (`tt-kmd` & `tt-umd`)** — Linux PCI driver fix widening BAR/TLB mmap slot stride to 1 TiB for >64 GiB BARs ([PR #372](https://github.com/tenstorrent/tt-kmd/pull/372)) and UMD cancellable NNG AIO fix for RTL simulator shutdown ([PR #4399](https://github.com/tenstorrent/tt-umd/pull/4399)).
-- **Zephyr RTOS** — hardware-validated the STM32 DMA stop fix on NUCLEO-F401RE (baseline 10/10 fail → patched 10/10 pass). [Test report on PR #125861](https://github.com/zephyrproject-rtos/zephyr/pull/125861#issuecomment-6899675046)
+- **Zephyr RTOS** — hardware-validated the STM32 DMA stop fix on NUCLEO-F401RE (baseline 10/10 fail → patched 10/10 pass). [Test report on merged PR #125861](https://github.com/zephyrproject-rtos/zephyr/pull/125861#issuecomment-6899675046)
 - **Linux IOMMU (`bcm2712`)** — RFC follow-up on subpage backing allocation for 4 KiB IOMMU page tables on 16 KiB ARM64 kernels (144 KiB → 48 KiB across 9 live tables on Pi 5). [Mailing-list thread](https://lore-kernel.gnuweeb.org/linux-iommu/20261211151452.2672-1-mohammedrah1289@gmail.com/T/)
 
-[All 9 contributions and hardware results →](OPEN_SOURCE.md)
+[All 7 contributions and hardware results →](OPEN_SOURCE.md)
