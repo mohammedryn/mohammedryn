@@ -1,6 +1,6 @@
 ### Mohammed Rayan
 
-Embedded firmware, Linux drivers, and bare-metal ARM work out of Bengaluru. Mostly C, FreeRTOS, and debugging things on real boards.
+Embedded firmware, Linux drivers, and bare-metal ARM work. Mostly C, FreeRTOS, and debugging things on real boards.
 
 ### Open source
 
